@@ -1,0 +1,4 @@
+/* Custom styles for GeoSinc */
+body {
+    padding-top: 70px; /* for fixed navbar if used */
+}

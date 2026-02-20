@@ -1,0 +1,6 @@
+# Ignore uploaded content and temporary files
+public/uploads/
+
+# OS or editor files
+.DS_Store
+*.swp
